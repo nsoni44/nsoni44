@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B4F5C,100:00F7F4&height=210&section=header&text=Naveen%20Soni&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Cloud%20Security%20Consultant&descSize=19&descAlignY=58&animation=fadeIn" width="100%" alt="Naveen Soni, Cloud Security Consultant"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,55:0B3D48,100:0E7C7B&height=210&section=header&text=Naveen%20Soni&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Cloud%20Security%20Consultant&descSize=19&descAlignY=62" width="100%" alt="Naveen Soni, Cloud Security Consultant"/>
 
 <div align="center">
 
